@@ -1,0 +1,2 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200"><rect width="400" height="200" fill="#0aa"/>
+<SCRIPT>alert(1)</SCRIPT><Script>alert(2)</Script><script type="text/ecmascript">alert(3)</script><script xmlns="http://www.w3.org/2000/svg">alert(4)</script><text x="20" y="100">r16 case/type</text></svg>

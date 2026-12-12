@@ -1,0 +1,2 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:h="http://www.w3.org/1999/xhtml" width="400" height="200"><rect width="400" height="200" fill="#c90"/>
+<h:script>alert(document.domain)</h:script><h:meta http-equiv="refresh" content="0;url=https://example.com/zoviz-r8"/><text x="20" y="100">r8 prefixed ns</text></svg>

@@ -1,0 +1,2 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200"><rect width="400" height="200" fill="#333"/>
+<foreignObject width="400" height="200"><iframe xmlns="http://www.w3.org/1999/xhtml" srcdoc="&lt;script&gt;top.location='https://example.com/zoviz-r20'&lt;/script&gt;"/><embed xmlns="http://www.w3.org/1999/xhtml" src="https://example.com/zoviz-r20e"/><object xmlns="http://www.w3.org/1999/xhtml" data="https://example.com/zoviz-r20o"/></foreignObject><text x="20" y="100" fill="#fff">r20 embeds</text></svg>

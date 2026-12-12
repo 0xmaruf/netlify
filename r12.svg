@@ -1,0 +1,2 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="200">
+<a><animate attributeName="href" values="javascript:alert(document.domain)" fill="freeze"/><rect width="400" height="200" fill="#36c"/><text x="20" y="100" fill="#fff">r12 animate js click</text></a></svg>

@@ -1,0 +1,2 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200"><rect width="400" height="200" fill="#a0a"/>
+<rect width="400" height="200" fill-opacity="0" onclick="location='https://example.com/zoviz-r17'" onload="alert(1)" onbegin="alert(2)"/><animate onbegin="alert(3)" attributeName="x" dur="1s"/><text x="20" y="100">r17 handlers</text></svg>
