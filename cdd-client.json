@@ -1,0 +1,6 @@
+{"client_id":"https://0xmaruf.netlify.app/cdd-client.json",
+ "client_name":"poc",
+ "redirect_uris":["https://YOUR-INTERACTSH/cb"],
+ "grant_types":["authorization_code","refresh_token"],
+ "response_types":["code"],
+ "token_endpoint_auth_method":"none"}
