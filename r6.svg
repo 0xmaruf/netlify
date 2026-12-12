@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200">
+  <a href="javascript:alert(document.domain)"><rect width="400" height="200" fill="purple"/><text x="20" y="100" fill="#fff">r6 click</text></a>
+  <foreignObject width="1" height="1"><iframe xmlns="http://www.w3.org/1999/xhtml" src="https://example.com/zoviz-r6"></iframe></foreignObject>
+</svg>

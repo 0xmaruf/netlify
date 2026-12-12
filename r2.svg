@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="200">
+  <a href="https://example.com/zoviz-r2" xlink:href="https://example.com/zoviz-r2">
+    <rect width="400" height="200" fill="red"/><text x="20" y="100" fill="#fff">r2 click</text>
+  </a>
+</svg>
