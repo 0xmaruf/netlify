@@ -1,6 +1,6 @@
 {"client_id":"https://0xmaruf.netlify.app/cdd-client.json",
  "client_name":"poc",
- "redirect_uris":["https://YOUR-INTERACTSH/cb"],
+ "redirect_uris":["https://dcenk2lc3cm0m6tv9q5g1zc6timn3tfiz.oast.online/cb"],
  "grant_types":["authorization_code","refresh_token"],
  "response_types":["code"],
  "token_endpoint_auth_method":"none"}
